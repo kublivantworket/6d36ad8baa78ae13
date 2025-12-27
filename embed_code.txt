@@ -1,0 +1,13 @@
+Video URL:
+https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/6d36ad8baa78ae13/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://kublivantworket.github.io/player/?list=https://raw.githubusercontent.com/kublivantworket/6d36ad8baa78ae13/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/7dXwcsyL/Toonworld4all-Dragon-Ball-Super-Ep-86-BD-720p-x265-10bit-Multi-Audio-ESubs-thumbnail.jpg
+
+Subtitles:
+  - eng (Songs & Signs (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/8a566c4a715fe86f_eng_0.ass
+  - eng (Closed Captions (Dub)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/a95e619c5bb695ca_eng_1.ass
+  - eng (Crunchyroll Subs (RH)): https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/38c5969b11812263_eng_2.ass
